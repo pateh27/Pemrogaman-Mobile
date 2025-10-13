@@ -1,0 +1,24 @@
+# Flutter/Dart
+build/
+.dart_tool/
+.packages
+.pub/
+pubspec.lock
+
+# Android
+android/.gradle/
+android/app/build/
+
+# iOS
+ios/Pods/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+
+# Windows
+windows/flutter/ephemeral/
+
+# Output
+*.apk
+*.aab
+*.so
+*.dll
